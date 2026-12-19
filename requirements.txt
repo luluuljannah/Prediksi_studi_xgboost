@@ -1,8 +1,7 @@
-pandas
-numpy
-scikit-learn
-xgboost
-matplotlib
-seaborn
-openpyxl
-jupyter
+streamlit>=1.50
+xgboost==3.4.1
+scikit-learn==1.7.2
+pandas==2.3.3
+numpy==2.3.3
+matplotlib>=3.7
+joblib>=1.3
