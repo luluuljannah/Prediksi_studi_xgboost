@@ -11,8 +11,7 @@ import streamlit as st
 import matplotlib.pyplot as plt
 
 from preprocessing import add_features
-
-MODEL_PATH = "model/xgb_dropout.joblib"
+MODEL_PATH = "xgb_dropout.joblib"
 DATA_PATH = "dataset.csv"
 DERIVED = ["Sem1 approval rate", "Sem2 approval rate", "Total approved",
            "Total enrolled", "Average grade", "Grade change", "Approved change"]
